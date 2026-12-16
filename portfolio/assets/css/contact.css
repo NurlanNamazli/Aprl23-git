@@ -1,0 +1,40 @@
+.contact{
+    padding: 60px 10%;
+}
+
+.contact-box{
+    display: flex;
+    gap: 40px;
+}
+
+.info{
+    flex:1;
+}
+
+.info h3{
+    font-size: 25px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.info p{
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+
+form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea{
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 5px;
+    padding: 15px;
+    color: #ffffff;
+    font-size: 15px;
+    font-family: inherit;
+}
