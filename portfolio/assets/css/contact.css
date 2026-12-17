@@ -1,23 +1,23 @@
-.contact{
-    padding: 60px 10%;
+.contact {
+    padding: 60px 160px;
 }
 
-.contact-box{
+.contact-box {
     display: flex;
-    gap: 40px;
+    gap: 30px;
 }
 
-.info{
-    flex:1;
+.info {
+    flex: 1;
 }
 
-.info h3{
+.info h3 {
     font-size: 25px;
     color: #ffffff;
     margin-bottom: 15px;
 }
 
-.info p{
+.info p {
     color: #94a3b8;
     margin-bottom: 10px;
 }
@@ -29,7 +29,8 @@ form {
     gap: 15px;
 }
 
-input, textarea{
+input,
+textarea {
     background-color: #1e293b;
     border: 1px solid #334155;
     border-radius: 5px;
@@ -37,4 +38,25 @@ input, textarea{
     color: #ffffff;
     font-size: 15px;
     font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+button {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 5px;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #0ea5e9;
 }

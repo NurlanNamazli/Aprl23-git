@@ -2,9 +2,9 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px;
-    border-top: 1px solid #1e278e;
-    color: #5f5f64;
+    padding: 25px 160px;
+    border-top: 1px solid #1e293b;
+    color: #64748b;
     font-size: 14px;
 }
 
