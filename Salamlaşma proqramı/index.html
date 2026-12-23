@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salamlaşma | Suallara cavab</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #192b4a;
+            color: #e2e8f0;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1;
+            padding: 50px 120px;
+        }
+
+        h1 {
+            font-size: 36px;
+            color: white;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            transition: 1s;
+        }
+
+        .card {
+            background: #101f3a;
+            padding: 28px;
+            border-radius: 10px;
+            transition: 1s;
+        }
+
+        .card h3 {
+            color: white;
+            margin: 10px 0;
+        }
+
+        .card p {
+            color: #d3def2;
+            margin-bottom: 10px;
+        }
+
+        .card strong {
+            color: #e2e8f0;
+        }
+
+        .card:hover {
+            background: #7cc4ff;
+        }
+
+        .card:hover h3,
+        .card:hover p,
+        .card:hover strong {
+            color: #0f1929;
+            transition: 1s;
+        }
+
+        @media(max-width: 800px) {
+            main {
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>Salam, JavaScript!</h1>
+
+        <div class="cards">
+            <div class="card">
+                <h3><strong>console.log()</strong>nə üçün istifadə olunur?</h3>
+                <p>Console-da yazı göstərmək üçün istifadə oluna bilər.</p>
+            </div>
+
+            <div class="card">
+                <h3><strong>alert()</strong> nə üçün istifadə olunur?</h3>
+                <p>Ekranda kiçik pəncərədə bir mesaj göstərmək üçün istifadə oluna bilər.</p>
+            </div>
+
+            <div class="card">
+                <h3>Inline, Internal və External JavaScript arasında fərq nədir?</h3>
+                <p><strong>Inline</strong> kod HTML teqinin içində yazılır.</p>
+                <p><strong>Internal</strong> kod script teqinin içində yazılır.</p>
+                <p><strong>External</strong> kod ayrı (name).js faylında yazılır.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        console.log("Mən JavaScript öyrənirəm!");
+        alert("Salam!");
+    </script>
+</body>
+
+</html>
